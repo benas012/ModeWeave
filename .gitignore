@@ -9,3 +9,17 @@ dist/
 tmp/
 data/
 logs/
+
+# Local benchmark report and exports
+/development-benchmarks/
+/docs/development-benchmarks.md
+/docs/figures/development-benchmarks.*
+/docs/figures/latency-20ms-*.png
+/docs/figures/latency-50ms.png
+/docs/figures/streaming-throughput.png
+/docs/figures/plot_development_benchmarks.py
+
+# Local report illustrations and LaTeX source
+/docs/system-architecture.tex
+/docs/figures/system-architecture.*
+/docs/figures/connection-sequence.*

@@ -133,9 +133,9 @@ P[k] = A[k] + B[k] + A[k+1] + B[k+1] - A[k+N] + B[k+N] + A[k+N+1] - B[k+N+1]
 
 Supply these as custom rows with the experiment's actual `N`. Each distinct unit-weight vacuum
 term has variance 1/2, giving reference variance 4. A/B denote the quadratures physically measured
-in that acquisition's X or P basis. The existing four-term lab default remains a separate formula;
-it is not a 2D preset. The [optimization report](../../benchmarks/reports/weighted-processing-optimization-2026-10-30.md)
-includes numerical checks of both eight-term rows and the retained temporal integration.
+in that acquisition's X or P basis. The four-term lab default remains a separate formula.
+See the [2D cluster tests](../native/redpitaya_nullifiers/tests/check_cluster2d.c)
+for numerical checks of the eight-term rows.
 
 ## Locking and collection windows
 

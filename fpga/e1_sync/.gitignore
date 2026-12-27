@@ -15,3 +15,10 @@ __pycache__/
 .plotdeps/
 .Xil/
 dfx_runtime.txt
+
+# Local board state, validation logs and generated Vivado reports
+/board-details.json
+/deployment.json
+/e1-low-arm-deployment-*.json
+/reboot-results.json
+/image/*.rpt
