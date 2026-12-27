@@ -326,7 +326,7 @@ class StreamControllerMixin:
                 self.connection_failure_active = False
                 if self.loading_active and self.loading_label in CONNECTION_OVERLAY_BUSY_LABELS:
                     self._show_connection_overlay(
-                        "Connected to RTQLM acquisition engine",
+                        "Connected to ModeWeave acquisition engine",
                         "Waiting for Red Pitaya samples",
                     )
                 if self.loading_label == "Opening sample stream":

@@ -69,7 +69,7 @@ class ReceiverApp(
     def __init__(self) -> None:
         configure_ui_logging()
         super().__init__()
-        self.title("RTQLM · Native receiver")
+        self.title("ModeWeave · Native receiver")
         self.geometry("1280x900")
         self.minsize(DIMENSIONS["min_width"], DIMENSIONS["min_height"])
 

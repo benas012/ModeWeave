@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280" height="360" viewBox="0 0 1280 360"
+     role="img" aria-labelledby="title description">
+  <title id="title">ModeWeave — Real-time quantum light measurements</title>
+  <desc id="description">An illustrative quadrature phase-space diagram compares a circular vacuum-noise reference with an ideal squeezed-state ellipse. The ellipse has half the vacuum standard deviation in X and twice the vacuum standard deviation in P, giving 6.02 dB of X squeezing relative to shot noise. This is a schematic, not experimental data.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161b30"/>
+      <stop offset=".55" stop-color="#11192a"/>
+      <stop offset="1" stop-color="#13182a"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".09" cy=".2" r=".72">
+      <stop stop-color="#254863" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#25324f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#78f0ce"/>
+      <stop offset="1" stop-color="#57bbf7"/>
+    </linearGradient>
+    <linearGradient id="ellipse" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#94f4d7" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#43bace" stop-opacity=".1"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1278" height="358" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="358" rx="22" fill="url(#background)" stroke="#303b52" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="url(#light)"/>
+
+    <!-- Two interlacing curves form the ModeWeave mark. -->
+    <g transform="translate(52 42)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6">
+      <path d="M0 39 C20 39 22 3 42 3 S64 39 84 39 S106 3 126 3" stroke="#afaaff"/>
+      <path d="M0 3 C20 3 22 39 42 39 S64 3 84 3 S106 39 126 39" stroke="url(#mark)"/>
+      <path d="M57.93 13.14 C61.47 18.06 64.53 23.94 68.07 28.86" stroke="#1b2b41" stroke-width="10.6"/>
+      <path d="M57.93 13.14 C61.47 18.06 64.53 23.94 68.07 28.86" stroke="#afaaff"/>
+    </g>
+
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="54" y="170" font-size="80" font-weight="700" letter-spacing="-3.6" fill="#f3f6ff">Mode<tspan fill="#78e6d0">Weave</tspan></text>
+      <text x="56" y="217" font-size="29" font-weight="500" fill="#c6d3e6">Real-time quantum light</text>
+      <text x="56" y="252" font-size="29" font-weight="500" fill="#c6d3e6">measurements</text>
+      <path d="M56 287H505" stroke="#394a61" stroke-width="1.5"/>
+      <text x="56" y="320" font-size="18" font-weight="600" letter-spacing="1.1" fill="#91a7bf">RED PITAYA · STEMlab 125-14</text>
+    </g>
+
+    <!-- Quadrature phase space. A single shared scale is used on both axes.
+         Vacuum sigma = 54 px; squeezed sigma_X = 27 px, sigma_P = 108 px.
+         Var(X)/Var(vacuum) = (27/54)^2 = 1/4, i.e. -6.0206 dB. -->
+    <rect x="572" y="25" width="682" height="310" rx="17" fill="#101724" stroke="#344157" stroke-width="1.4"/>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="600" y="65" font-size="17" font-weight="600" letter-spacing="1.5" fill="#b3c2d6">QUADRATURE NOISE</text>
+      <text x="1227" y="65" text-anchor="end" font-size="16" fill="#869bb4">Illustrative ideal state</text>
+
+      <!-- Phase-space axes; no measured units are implied. -->
+      <g fill="none" stroke="#51647b" stroke-width="1.5">
+        <path d="M862 191H1207 M1034 77V307"/>
+        <path d="M1200 187L1207 191L1200 195 M1030 84L1034 77L1038 84" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g fill="#aebed2" font-size="20" font-style="italic">
+        <text x="1212" y="198">X</text>
+        <text x="1045" y="91">P</text>
+      </g>
+
+      <!-- The vacuum circle and the squeezed ellipse are centered at the origin. -->
+      <ellipse cx="1034" cy="191" rx="27" ry="108" fill="url(#ellipse)" stroke="#76e6cf" stroke-width="3.1"/>
+      <circle cx="1034" cy="191" r="54" fill="none" stroke="#a9b5df" stroke-width="2.1" stroke-dasharray="6 6"/>
+      <circle cx="1034" cy="191" r="3" fill="#f2f5ff"/>
+
+      <!-- Descriptive legend. -->
+      <path d="M600 111H625" stroke="#a9b5df" stroke-width="2.3" stroke-dasharray="6 5" stroke-linecap="round"/>
+      <text x="636" y="117" font-size="20" fill="#c9d4e5">Vacuum reference</text>
+      <path d="M600 145H625" stroke="#76e6cf" stroke-width="3" stroke-linecap="round"/>
+      <text x="636" y="151" font-size="20" fill="#c9d4e5">Squeezed state</text>
+      <text x="597" y="223" font-size="50" font-weight="650" letter-spacing="-1.7" fill="#76e6cf">−6.0<tspan font-size="27" letter-spacing="0"> dB</tspan></text>
+      <text x="600" y="253" font-size="18" fill="#c4d2e3">X variance vs. shot noise</text>
+      <text x="600" y="286" font-size="17" fill="#8fa3ba">P variance increases</text>
+    </g>
+  </g>
+</svg>
