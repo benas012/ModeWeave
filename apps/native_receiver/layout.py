@@ -204,7 +204,7 @@ class LayoutMixin:
         brand = ttk.Frame(sidebar, style="Sidebar.TFrame")
         brand.grid(row=0, column=0, sticky="ew", pady=(0, 12))
         brand.columnconfigure(0, weight=1)
-        ttk.Label(brand, text="RTQLM", style="SidebarTitle.TLabel").grid(
+        ttk.Label(brand, text="ModeWeave", style="SidebarTitle.TLabel").grid(
             row=0, column=0, sticky="w"
         )
         ttk.Label(brand, text="Quantum-light receiver", style="SidebarMuted.TLabel").grid(

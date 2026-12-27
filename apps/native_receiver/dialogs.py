@@ -220,7 +220,7 @@ class AddRedPitayaDialog(tk.Toplevel):
         )
         ttk.Label(
             shell,
-            text="Register a board with the RTQLM acquisition engine.",
+            text="Register a board with the ModeWeave acquisition engine.",
             style="Muted.TLabel",
         ).grid(row=1, column=0, columnspan=2, sticky="w", pady=(2, 14))
 
@@ -305,7 +305,7 @@ class EngineSettingsDialog(tk.Toplevel):
         )
         ttk.Label(
             shell,
-            text="Configure the local RTQLM control endpoint and startup behavior.",
+            text="Configure the local ModeWeave control endpoint and startup behavior.",
             style="Muted.TLabel",
         ).grid(row=1, column=0, columnspan=3, sticky="w", pady=(2, 14))
 

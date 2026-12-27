@@ -134,7 +134,7 @@ def check_slow_redpitaya_connect_keeps_tk_ui_responsive(
         assert app.connection_failure_active
         assert app.signal_notice_items
         assert app.canvas.itemcget(app.signal_notice_items[-1], "text") == (
-            "Red Pitaya is not connected to the RTQLM acquisition engine"
+            "Red Pitaya is not connected to the ModeWeave acquisition engine"
         )
         for toast in [*app.toast_frames]:
             app._dismiss_toast(toast)

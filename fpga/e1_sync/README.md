@@ -58,7 +58,7 @@ physical edge-offset measurement is deliberately not claimed. Metadata records
 
 ## Capture
 
-From the RTQLM workspace on this PC, after installation:
+After installation, run these commands from the ModeWeave repository root.
 
 ```powershell
 .\.venv\Scripts\python.exe fpga\e1_sync\capture.py --output fpga\e1_sync\captures\latest.npz

@@ -1,4 +1,4 @@
-# ![RTQLM · Quantum light measurements on Red Pitaya STEMlab 125-14. Simulated traces at 1.0 and 1.7 kHz.](docs/rtqlm.svg)
+# ![ModeWeave · Quantum light measurements on Red Pitaya STEMlab 125-14. Simulated traces at 1.0 and 1.7 kHz.](docs/modeweave.svg)
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a> &nbsp;·&nbsp;
@@ -8,7 +8,7 @@
   <a href="#fpga-images">FPGA images</a>
 </p>
 
-**Measure squeezing and cluster-state nullifiers as you tune your optical setup.** RTQLM reads
+**Measure squeezing and cluster-state nullifiers as you tune your optical setup.** ModeWeave reads
 two homodyne detector signals from a Red Pitaya and displays their variance relative to a
 shot-noise reference in decibels.
 
@@ -29,7 +29,7 @@ You'll need [uv](https://docs.astral.sh/uv/) and **Python 3.11+**. The desktop a
 
 ### Connect a Red Pitaya
 
-1. Install the Red Pitaya streaming client that matches your board OS. If RTQLM cannot find it,
+1. Install the Red Pitaya streaming client that matches your board OS. If ModeWeave cannot find it,
    set `QL_STREAMING_MODULE_PATH` in `.env` to the client's `python_lib` directory.
    See the [configuration example](.env.example).
 2. Launch the receiver. By default, it starts the local engine for you.
@@ -87,7 +87,7 @@ The API has no built-in authentication.
 ### From samples to a measurement
 
 In the lab preset, each **308 ns** time bin yields one quadrature value per channel. At **125 MS/s**,
-a bin spans 38.5 samples, so RTQLM [alternates between 38 and 39 samples](docs/nullifiers.md#lab-postprocessing-method-receiver-default)
+a bin spans 38.5 samples, so ModeWeave [alternates between 38 and 39 samples](docs/nullifiers.md#lab-postprocessing-method-receiver-default)
 to stay aligned. It weights and sums the samples in each bin, then uses the resulting values in one of two ways.
 
 | Measurement | What the receiver shows |
@@ -97,7 +97,7 @@ to stay aligned. It weights and sums the samples in each bin, then uses the resu
 
 ### Author and license
 
-[Benas (@benas012)](https://github.com/benas012) created RTQLM for real-time quantum optics measurements.
+[Benas (@benas012)](https://github.com/benas012) created ModeWeave for real-time quantum optics measurements.
 This repository has no project-wide license. Contact the author for permission to reuse or redistribute the code.
 
 ## FPGA images

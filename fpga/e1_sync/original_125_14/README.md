@@ -2,7 +2,7 @@
 
 Target: original 14-bit, two-input STEMlab 125-14 with Zynq 7010, model directory
 `z10_125`. This is a separate build/package of the common Z10 v0.94 sources with
-the existing RTQLM E1 modification. It is not a Z7020 or 125-10 qualification.
+the existing ModeWeave E1 modification. It is not a Z7020 or 125-10 qualification.
 
 Hardware validation has **not** been performed on an original board. The build
 manifest records synthesis/routed timing and simulation results separately from
@@ -37,16 +37,16 @@ shot-noise normalization, masks E1 HIGH during measurement, and uses both E1 sta
 during shot-noise calibration. The on-card C worker does not need new formulas.
 
 The standard BRAM waveform generators remain available. DDR-to-DAC waveform
-playback is disabled, matching the existing RTQLM capture image. The GPIO history
+playback is disabled, matching the existing ModeWeave capture image. The GPIO history
 tap defaults to 5; its physical analogue-to-E1 timing offset still requires a
 shared analogue/digital transition test on the actual board.
 
-## Build from the RTQLM repository
+## Build from the ModeWeave repository
 
 Requires the pinned upstream checkout under `fpga/e1_sync/upstream`, Python, Git,
-and Vivado 2025.1. The isolated source/build tree is `tmp/o125` under the RTQLM
+and Vivado 2025.1. The isolated source/build tree is `tmp/o125` under the ModeWeave
 repository, keeping generated IP paths within Windows tool limits.
-Rebuilding requires the full RTQLM repository; the extracted package's SD-card
+Rebuilding requires the full ModeWeave repository. The extracted package's SD-card
 installer works independently with Python and the included `image/` directory.
 
 ```powershell

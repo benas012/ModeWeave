@@ -60,7 +60,7 @@ CONNECTION_OVERLAY_BUSY_LABELS = frozenset(
 )
 CONNECTION_OVERLAY_BG = "#10141b"
 CONNECTION_OVERLAY_OPACITY = 0.70
-CONNECTION_FAILED_NOTICE = "Red Pitaya is not connected to the RTQLM acquisition engine"
+CONNECTION_FAILED_NOTICE = "Red Pitaya is not connected to the ModeWeave acquisition engine"
 CONNECTION_FAILED_SPECTRUM_NOTICE = "Spectrum unavailable until Red Pitaya is connected"
 DEFAULT_SIGNAL_SCRIPT = """\
 # Available:

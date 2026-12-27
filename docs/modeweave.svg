@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="title description">
-  <title id="title">RTQLM · Quantum light measurements</title>
+  <title id="title">ModeWeave · Quantum light measurements</title>
   <desc id="description">Red Pitaya STEMlab 125-14. The first 2.5 ms of a simulated frame at 100 kS/s show a 1 kHz tone on channel one and a 1.7 kHz tone on channel two.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="0.35">
@@ -86,7 +86,7 @@
       <path d="M0 -3V3 M8 -10V10 M16 -5V5 M24 -14V14 M32 -4V4"/>
     </g>
     <text x="110" y="76" font-size="18" font-weight="600" letter-spacing="2.2" fill="#76e7d4">RED PITAYA · STEMlab 125-14</text>
-    <text x="49" y="184" font-size="108" font-weight="700" letter-spacing="-4" fill="#f3f8ff">RTQLM</text>
+    <text x="50" y="178" font-size="78" font-weight="700" letter-spacing="-3" fill="#f3f8ff">Mode<tspan fill="#76e7d4">Weave</tspan></text>
     <text x="56" y="236" font-size="30" fill="#c1d5e6">Quantum light measurements</text>
   </g>
 
