@@ -1,4 +1,4 @@
-# ![ModeWeave · Real-time quantum light measurements. Illustration of quadrature squeezing relative to the vacuum-noise reference.](docs/modeweave.svg)
+# ![ModeWeave · Real-time quantum light measurements. Illustrative cluster squeezing trace near −3 dB over 5 ms, relative to shot noise at 0 dB.](docs/modeweave.svg)
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a> &nbsp;·&nbsp;
