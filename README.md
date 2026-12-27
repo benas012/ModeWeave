@@ -1,4 +1,4 @@
-# ![ModeWeave · Real-time quantum light measurements. Illustration of quadrature squeezing relative to the vacuum-noise reference.](docs/modeweave.svg)
+# ![ModeWeave · Real-time quantum light measurements. Illustrative cluster squeezing trace near −3 dB over 5 ms, relative to shot noise at 0 dB.](docs/modeweave.svg)
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a> &nbsp;·&nbsp;
@@ -47,7 +47,8 @@ You'll need [uv](https://docs.astral.sh/uv/) and **Python 3.11+**. The desktop a
 ### Simulator demo
 
 The [simulator](src/redpitaya_acquisition/acquisition/simulator.py) generates 1.0 kHz and 1.7 kHz
-test tones. The desktop device list only shows physical boards, so this demo uses the engine API.
+test tones. The banner's squeezing plot uses synthetic example data. The desktop device list
+only shows physical boards, so this demo uses the engine API.
 
 Start the engine in one terminal. Wait for the [health check](http://127.0.0.1:8080/health/ready)
 to return `ready`.
