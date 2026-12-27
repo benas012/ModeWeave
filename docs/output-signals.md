@@ -61,7 +61,6 @@ For a **100 Hz test** with 65,536 buffer samples, the fitted requested DAC rate 
 would round to zero cycles and was rejected. A real-board square-wave check through
 the coded app measured approximately 100.000640 Hz over 26 periods, with no sample
 loss or packet gaps; ADC acquisition remained at 15.625 MS/s on the same stream.
-See [the 100 Hz capture](../tmp/lab_comparison_20261004/output_100hz_report.json).
 
 For example, the default buffer/rate turns a 1,000 Hz request into approximately 953.674 Hz;
 976,562.5 Hz is exact. Increase buffer length or lower DAC rate for finer frequency resolution.
@@ -103,8 +102,7 @@ CH1 setup now reserves 16 MiB for ADC acquisition, with 1 MiB blocks and an unch
 15.625 MS/s sample rate. The DAC reserves 12,584,448 bytes for those blocks. The editor and
 original OUT1 button both started and produced a detectable sine on CH1 with this allocation;
 the playback capture and subsequent 60-second capture reported no new sample loss or packet
-gaps. See [the shared-memory check](../tmp/lab_comparison_20261004/output_shared_memory_report.json)
-and [the settled playback and repeat-start check](../tmp/lab_comparison_20261004/output_playback_repeat_report.json).
+gaps.
 This check confirmed the sine frequency and disappearance after stopping; it did not independently
 calibrate the input voltage conversion or output amplitude against an external instrument.
 Stopping playback can leave a held DC value at the DAC: it does not guarantee a zero-volt output.

@@ -62,8 +62,13 @@ target/pin/synchronizer checks, and missing or stale image/simulation evidence.
 ## Prepare an SD card without the older board
 
 Shut down and power off the RP before moving its SD card to a card reader.
-Extract the package and identify the mounted **boot partition** containing
-`fpga/z10_125/v0.94/`. Run a preview first, replacing `E:/` with that partition:
+From a checkout, open `fpga/e1_sync/original_125_14/`. The installer uses the
+included `image/` directory, so you can skip the Vivado build and packaging
+steps. If you built a ZIP with `package.py`, you can also run the installer
+from the extracted package. The ZIP includes the generated build reports.
+
+Identify the mounted **boot partition** containing `fpga/z10_125/v0.94/`.
+Run a preview first, replacing `E:/` with that partition:
 
 ```powershell
 python install_sd.py --boot-root E:/
@@ -96,4 +101,5 @@ with the RP powered off; retain its factory device-tree file.
 
 - Pinned source: https://github.com/RedPitaya/RedPitaya-FPGA/tree/c3fc4f6ebebf9b24f008ecb606eb7a3a23f62422
 - Official model/build mapping: https://github.com/RedPitaya/RedPitaya/blob/master/Makefile.x86
-- Original-board source and pin changes: the package's `source/upstream.patch`.
+- Original-board source and pin changes are in `source.patch` in the checkout
+  and `source/upstream.patch` in the generated package.

@@ -83,8 +83,9 @@ equivalent width at the selected rate. Time-based bins use consecutive boundarie
 clock, alternating the lower and upper sample counts when needed. The UI reports their average
 width and individual sampled durations. The count pattern survives ordinary packet splits.
 
-For the v0.94 server stream, select **Use 62.5 MS/s server stream**. This uses
-engine-side E1-gated analysis; see the [live results and limitations](../../docs/server-stream-v094-2026-11-02.md).
+For the v0.94 server stream, select **Use 62.5 MS/s server stream**. The engine
+applies the E1 gate. A gap resets partial modes and rolling windows, so the
+number of delivered blocks can exceed the number of complete measurements.
 For the ARM comparison with a 308 ns mode, enter **0.308** and choose **Use 125 MS/s buffered captures** in
 Setup. This reconnects the selected board at decimation 1 and processes independent
 625,024-sample captures on its C processor. Only a 1,024-sample raw waveform preview
@@ -93,12 +94,6 @@ its waveform history does not join separate captures. At this rate a requested 3
 width gives alternating 38/39 samples (304/312 ns), averaging 308 ns. Disconnect restores the previous
 FPGA image; reconnect resumes the selected buffered mode. To return to raw continuous
 streaming, disconnect, select a suitable sidebar decimation and apply its settings.
-
-The optimized buffered reader removes the extra capture pause and reuses completed
-board results for display. The validated 625,024-sample configuration reached about
-7.3 new frames/s on the test board. It preserves full capture processing and checks
-the optimized voltage conversion against the SDK. See the
-[capture performance measurements](../../docs/capture-performance-2026-10-29.md).
 
 When the engine has the native Red Pitaya backend enabled, the same controls send commands to
 the board's C processor. Its continuous ADC relay preserves the raw waveform stream; the receiver

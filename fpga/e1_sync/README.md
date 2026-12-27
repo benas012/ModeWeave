@@ -4,8 +4,9 @@ Separate FPGA/capture project for the connected **STEMlab 125-14 Gen 2 Pro,
 Zynq 7010** (`z10_125_pro_v2`). Base: official `Release_2026.1`, commit
 `c3fc4f6ebebf9b24f008ecb606eb7a3a23f62422`, built with Vivado 2025.1.
 
-**Installed and tested on the real board, including a reboot.** See
-[REPORT.md](REPORT.md) for the measured timings, sample files and verification.
+**Tested on the Gen 2 Pro, including a reboot.** Both channels reproduced a
+1 kHz loopback signal. E1 stayed HIGH during this test, so the physical timing
+offset between an E1 edge and the analogue inputs still needs calibration.
 
 For the **original STEMlab 125-14** (`z10_125`), see
 [the separate build and SD-card installer](original_125_14/README.md). That target
@@ -92,8 +93,9 @@ e1_tag_sim`, and `xsim e1_tag_sim -runall` from `sim`. Decoder checks:
 `python -m unittest discover -s fpga/e1_sync -p test_decode.py -v`.
 
 After the build, run `python fpga/e1_sync/check_build.py` from the workspace to
-verify routed timing and copy the images and reports to `image/`. Deployment
-requires this timing result and the matching image hashes. For subsequent RTL
+verify routed timing and copy the images and reports to `image/`. Git excludes
+the generated Vivado reports. Deployment checks the timing result and image
+hashes in [build-results.json](build-results.json). For subsequent RTL
 edits, run Vivado with `-source rebuild.tcl` from this folder to reuse the vendor
 IP builds, use `Performance_ExplorePostRoutePhysOpt`, and include the E1
 synchronizer timing/CDC reports. The deployment check uses the final post-route

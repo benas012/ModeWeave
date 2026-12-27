@@ -3,3 +3,5 @@
 *.log
 *.jou
 __pycache__/
+/image/*.rpt
+/rtqlm-e1-original-125-14.zip

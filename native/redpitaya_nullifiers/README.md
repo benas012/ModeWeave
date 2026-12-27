@@ -36,8 +36,8 @@ combined with `explicitModeTemplate`. Send `sampledModeTemplates: []` to restore
 weights. Existing workers must be rebuilt to accept the new setting; automatic installation
 preserves installed executables.
 
-For the current two-channel **50 ms at 125 MS/s** acquisition and TCP configuration,
-see [the 50 ms implementation and measured benchmark](../../../benchmarks/reports/capture-50ms-2026-11-07.md).
+For a two-channel **50 ms at 125 MS/s** acquisition, see the
+[example commands](example-50ms-commands.jsonl).
 Build both `make board buffered-board`: buffered ARM sessions use the binary-capable
 worker's authenticated TCP connection for commands/results, while SSH only launches it.
 The TCP launcher records its worker PID and process start time, releases that same
@@ -213,12 +213,8 @@ These benchmarks keep the gate enabled. `--gate-pin DIO3_N` selects the other ra
 `--gate-pin none` disables it for a diagnostic. The readout option affects hardware DMA trials;
 synthetic RAM trials have no DMA to copy. `postAcquisitionMs` excludes setup, HIGH wait and
 trigger/fill wait. Inspect copy/projection together and p95, not projection alone.
-See [the acquisition/optimization review](../../../benchmarks/reports/acquisition-gate-and-c-optimization-2026-10-31.md).
-The subsequent [measured pipeline and transmission review](../../../benchmarks/reports/pipeline-review-2026-10-31.md)
-includes 1,000 physical captures, the paired stopped-DMA comparison, and lossless-codec results.
-The [half-rate experiment](../../../benchmarks/reports/half-rate-review-2026-11-01.md) compares fresh captures
-at 125 and 62.5 MS/s with equal capture duration. The isolated review runner accepts
-`--decimation` and `--capture-samples` for reproducing that comparison.
+To compare 125 and 62.5 MS/s with equal capture duration, set `--decimation` and
+`--capture-samples` on the external review runner.
 `NF_PROFILE_IO=1` writes serialization time, blocking stdout time, process CPU seconds,
 RSS high-water mark and response bytes to stderr (one JSON line per response). It leaves
 the normal stdout protocol intact. The stdout timer is not a remote-delivery acknowledgement.
@@ -451,8 +447,7 @@ statistics/dB stages, plus the number of actual `log10` calls. Capture replies e
 projection, acquisition cleanup and processing; it excludes acquisition setup/wait, JSON and
 transport. `rawProjection` is contained in `read`, so they must not be added together.
 
-See the [measured before/after report](../../../benchmarks/reports/weighted-processing-optimization-2026-10-30.md)
-for scope, numerical accuracy and the remaining ARM/FPGA latency limits.
+See the [weighted processing tests](tests/check_weighted.c) for numerical checks.
 
 SDK declarations were compile-checked against Red Pitaya commit
 `0e46d64396a57752bf97315789d6cc6c9fbddad8`. See the official

@@ -5,8 +5,8 @@ For **C calculation on the Red Pitaya ARM processor**, use the
 When `QL_NATIVE_NULLIFIER_ENABLED=true`, these HTTP endpoints control the installed C processor
 for the selected `QL_NATIVE_NULLIFIER_HOSTS`. The receiver uses its results directly. Other
 devices use the Python processor on the engine host.
-The [verified rp-f0f9eb.local deployment](native-nullifier-board-validation.md) includes the exact
-SSH command and examples for the installed native C executable.
+See [Send commands](../native/redpitaya_nullifiers/README.md#send-commands)
+for the SSH command and examples for the installed native C executable.
 
 Each device has an optional nullifier processor in the engine. Send commands to
 `POST /api/v1/devices/{deviceId}/nullifiers/commands` to change the calculation without editing code
