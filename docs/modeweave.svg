@@ -53,7 +53,6 @@
     <rect x="572" y="25" width="682" height="310" rx="17" fill="#101724" stroke="#344157" stroke-width="1.4"/>
     <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
       <text x="600" y="65" font-size="17" font-weight="600" letter-spacing="1.5" fill="#b3c2d6">CLUSTER SQUEEZING</text>
-      <text x="1227" y="65" text-anchor="end" font-size="16" fill="#869bb4">Illustrative trace</text>
 
       <!-- Below-shot-noise area and grid. -->
       <rect x="654" y="120.67" width="572" height="148.33" fill="#18312e" opacity=".19"/>

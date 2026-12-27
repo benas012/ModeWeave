@@ -47,7 +47,8 @@ You'll need [uv](https://docs.astral.sh/uv/) and **Python 3.11+**. The desktop a
 ### Simulator demo
 
 The [simulator](src/redpitaya_acquisition/acquisition/simulator.py) generates 1.0 kHz and 1.7 kHz
-test tones. The desktop device list only shows physical boards, so this demo uses the engine API.
+test tones. The banner's squeezing plot uses synthetic example data. The desktop device list
+only shows physical boards, so this demo uses the engine API.
 
 Start the engine in one terminal. Wait for the [health check](http://127.0.0.1:8080/health/ready)
 to return `ready`.
